@@ -1,5 +1,5 @@
 {
-  "parent": "farmersdelight:block/pie_slice3",
+  "parent": "arbitrarydelight:block/pizza_slice3",
   "textures": {
     "particle": "arbitrarydelight:block/veggie_pizza_top",
     "bottom": "arbitrarydelight:block/pizza_bottom",
